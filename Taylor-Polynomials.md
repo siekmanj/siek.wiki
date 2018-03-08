@@ -1,0 +1,1 @@
+taylor.h includes a set of math functions that perform various operations like sin, cos, tan, sqrt, using taylor approximations.
